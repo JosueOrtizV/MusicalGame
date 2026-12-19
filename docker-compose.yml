@@ -1,6 +1,7 @@
 services:
   server:
     container_name: musicalgame-server-1
+    init: true
     build:
       context: .
       dockerfile: musical-blocks-server/Dockerfile
@@ -42,6 +43,7 @@ services:
 
   client:
     container_name: musicalgame-client-1
+    init: true
     build:
       context: .
       dockerfile: musical-blocks-client/Dockerfile
